@@ -4,12 +4,9 @@ import '../models/amiibo_model.dart';
 import '../screens/main_screen.dart';
 
 void main() async {
-  // Wajib dipanggil sebelum Hive.initFlutter()
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Inisialisasi Hive dan daftarkan TypeAdapter
   await Hive.initFlutter();
-  // AmiiboAdapter dibuat oleh build_runner
   Hive.registerAdapter(AmiiboAdapter());
 
   runApp(const AmiiboApp());
